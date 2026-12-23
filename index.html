@@ -2,352 +2,162 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Trilogía Estoica: 3 libros por 9,99 € | Pensamiento Estoico</title>
+<meta name="description" content="Tres guías estoicas para dejar de darle vueltas a todo, tomar distancia y poner límites. Con fichas para imprimir. PDF, garantía de 7 días.">
+<link rel="canonical" href="https://es.stoicresethub.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://es.stoicresethub.com/">
+<meta property="og:title" content="Deja de perder días por el silencio de otra persona"><meta property="og:description" content="La Trilogía Estoica. Tres libros prácticos por 9,99 €.">
+<meta property="og:image" content="https://es.stoicresethub.com/assets/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#10261E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310261E'/%3E%3Cpath d='M16 7l9 5H7zM8 13h16v2H8zM9 16h3v7H9zM14.500 16h3v7h-3zM20 16h3v7h-3zM7 24h18v2H7z' fill='%23FFC629'/%3E%3C/svg%3E">
+<!-- GA -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BQY7DVLEL1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-BQY7DVLEL1');
-</script>
-<title>Pensamiento Estoico – El Poder de No Reaccionar</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BQY7DVLEL1');</script>
+<!-- /GA -->
 <style>
-  :root { --accent: #C8F135; }
-  .font-serif-display { font-family: 'Playfair Display', serif; }
-  .text-accent { color: var(--accent); }
-  .bg-accent { background-color: var(--accent); }
-  .border-accent { border-color: var(--accent); }
-  @keyframes pulse-glow {
-    0%,100% { box-shadow: 0 8px 28px rgba(200,241,53,0.1); }
-    50% { box-shadow: 0 14px 40px rgba(200,241,53,0.2); transform: scale(1.015); }
-  }
-  .btn-pulse { animation: pulse-glow 2.8s infinite; }
-  @keyframes shine {
-    0% { left: -100%; }
-    18% { left: 200%; }
-    100% { left: 200%; }
-  }
-  .btn-shine::after {
-    content: '';
-    position: absolute;
-    top: 0; left: -100%;
-    width: 50%; height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
-    transform: skewX(-22deg);
-    animation: shine 3.8s infinite;
-  }
-  .reveal { opacity: 0; transform: translateY(32px); transition: all 0.9s cubic-bezier(0.16,1,0.3,1); }
-  .reveal.active { opacity: 1; transform: translateY(0); }
-  details summary::-webkit-details-marker { display: none; }
-  details summary::after { content: '+'; color: var(--accent); font-size: 1.5rem; font-weight: 300; transition: transform 0.3s; flex-shrink: 0; }
-  details[open] summary::after { transform: rotate(45deg); color: #fff; }
+@font-face{font-family:Bric;font-weight:200 800;src:url(assets/bricolage.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Fig;font-weight:300 900;src:url(assets/figtree.woff2) format("woff2");font-display:swap}
+:root{--d:#10261e;--d2:#1a382d;--y:#ffc629;--ink:#14201b;--mut:#53605a;--pale:#eef1ef;--line:#d2d9d5;--red:#c23a22;--g:#1c6b48}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18.500px/1.58 Fig,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}a{color:inherit}p{text-wrap:pretty}
+h1,h2,h3{font-family:Bric,system-ui,sans-serif;font-weight:800;letter-spacing:-.032em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(33px,4.700vw,54px)}h3{font-size:25px;line-height:1.15;letter-spacing:-.02em}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}.n{width:min(740px,100% - 40px);margin-inline:auto}
+section{padding:84px 0}.n p+p{margin-top:17px}
+.cta{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:66px;padding:13px 36px;background:var(--y);color:#16130a;border-radius:9px;font:800 21px/1.2 Bric,sans-serif;letter-spacing:-.015em;text-decoration:none;text-align:center;box-shadow:0 5px 0 #c98f00;transition:transform .12s,box-shadow .12s,background .15s}
+.cta small{font:600 14.500px/1.3 Fig,sans-serif;letter-spacing:0;margin-top:3px;opacity:.82}.cta:hover{background:#ffd34f}.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #c98f00}
+:focus-visible{outline:3px solid #3a6fe0;outline-offset:4px;border-radius:5px}
+.safe{font-size:15.500px;color:var(--mut);margin-top:17px}.dark .safe,.hero .safe{color:#a9bdb2}
+.dark{background:var(--d);color:#dfe8e2}.dark h2,.dark h3{color:#fff}.pale{background:var(--pale)}
+.hd{background:var(--d);color:#fff;padding:15px 0}.hd .w{display:flex;align-items:center;gap:11px;font:700 18px/1 Bric,sans-serif}.hd img{width:36px;height:36px}
+.hero{background:var(--d);color:#dfe8e2;padding:26px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.08fr 1fr;gap:34px;align-items:center}
+.hero h1{font-size:clamp(40px,5.300vw,68px);line-height:.98;color:#fff}.hero h1 em{font-style:normal;color:var(--y)}
+.hero .sub{font-size:20.500px;line-height:1.5;margin:22px 0 28px;max-width:31em}
+.art{position:relative;align-self:end;min-height:560px}.art .m{position:absolute;width:86%;left:7%;top:0;opacity:.95;-webkit-mask:linear-gradient(#000 62%,transparent 90%);mask:linear-gradient(#000 62%,transparent 90%)}.art .b{position:absolute;bottom:26px;left:-3%;width:106%;max-width:none}
+.facts{background:var(--d2);color:#fff;padding:22px 0}.facts .w{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.facts b{display:block;font:800 31px/1.1 Bric,sans-serif;color:var(--y)}.facts span{font-size:15.500px;color:#c8d6ce}
+.ck{list-style:none;margin:30px 0}.ck li{padding:14px 0 14px 42px;border-top:1px solid var(--line);position:relative;line-height:1.45}.ck li:last-child{border-bottom:1px solid var(--line)}.ck li::before{content:"";position:absolute;left:4px;top:17px;width:20px;height:20px;border:2px solid var(--red);border-radius:4px}.ck li::after{content:"";position:absolute;left:10px;top:18.500px;width:6px;height:12px;border:solid var(--red);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.big{font:700 25px/1.32 Bric,sans-serif;letter-spacing:-.02em}
+.calc{background:#fff;color:var(--ink);border-radius:12px;padding:34px 36px;margin-top:34px}.calc label{font-weight:700;display:block}.calc input{width:100%;margin:20px 0 24px;accent-color:var(--g);height:30px;cursor:pointer}.calc .r{display:grid;grid-template-columns:1fr 1fr;gap:20px}.calc .r b{display:block;font:800 clamp(38px,6vw,60px)/1 Bric,sans-serif;color:var(--red);letter-spacing:-.04em}.calc .r span{font-size:16px;color:var(--mut)}
+.fs{display:grid;grid-template-columns:1fr 1fr;margin:36px 0 26px;border-radius:12px;overflow:hidden}.fs>div{padding:30px 32px}.fs h3{font-size:19px;margin-bottom:10px}.fs p{font-size:21px;line-height:1.4}.fs .a{background:var(--pale)}.fs .z{background:var(--red);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;margin-top:46px}.steps b{font:800 17px/1.2 Bric,sans-serif;color:var(--y);display:block;margin-bottom:9px}.steps>div{border-top:3px solid var(--y);padding-top:18px}.steps p{margin-top:9px;color:#c8d6ce}
+.bk{display:grid;grid-template-columns:270px 1fr;gap:54px;align-items:start;padding:56px 0;border-top:1px solid var(--line)}.bk:first-of-type{border:0}.bk img.c{border-radius:3px 6px 6px 3px;box-shadow:0 26px 40px -18px #0008,0 3px 10px #0003}.bk h3{font-size:clamp(27px,3.300vw,38px);line-height:1.04}.bk .p{font-size:20px;margin:11px 0 18px;color:#35423c}.bk ul{list-style:none}.bk li{position:relative;padding:9px 0 9px 32px;line-height:1.46}.bk li::before,.box li::before,.yes li::before{content:"";position:absolute;left:4px;top:13px;width:7px;height:14px;border:solid var(--g);border-width:0 3px 3px 0;transform:rotate(42deg)}.bk li i{font-style:normal;color:var(--mut);white-space:nowrap}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x proximity;margin-top:36px;padding-bottom:18px}.gal img{border-radius:5px;border:1px solid var(--line);scroll-snap-align:start;background:#fff;height:100%;object-fit:contain;object-position:top}
+.mid{text-align:center;margin-top:42px}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:38px}.fit>div{padding:32px;border-radius:12px;background:#fff}.fit ul{list-style:none;margin-top:12px}.fit li{position:relative;padding:9px 0 9px 32px;line-height:1.45}.no li::before{content:"";position:absolute;left:3px;top:21px;width:14px;height:3px;background:var(--red)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:44px}.ph img{width:132px;height:132px;border-radius:50%;background:#081510;margin-bottom:18px}.ph p{font:600 20px/1.38 Bric,sans-serif;letter-spacing:-.012em;color:#fff}.ph span{display:block;margin-top:11px;font-size:15.500px;color:#a9bdb2}
+.offer{background:var(--y);color:#16130a}.offer .g{display:grid;grid-template-columns:1fr minmax(0,470px);gap:56px;align-items:center}.offer h2{font-size:clamp(38px,5.300vw,64px)}.offer .g>div>p{margin-top:18px;font-size:20px;max-width:27em}
+.box{background:#fff;border-radius:14px;padding:34px}.box table{width:100%;border-collapse:collapse;font-size:17px}.box td{padding:10px 0;border-bottom:1px solid var(--line)}.box td+td{text-align:right;white-space:nowrap}.box .t td{border:0;color:var(--mut)}.box .t s{font-weight:700}.pr{display:flex;align-items:baseline;gap:13px;margin:12px 0 20px}.pr b{font:800 78px/.9 Bric,sans-serif;letter-spacing:-.05em}.pr span{color:var(--mut);line-height:1.3;font-size:16.500px}.box .cta{width:100%;font-size:22px}.box ul{list-style:none;margin-top:22px}.box li{position:relative;padding:6px 0 6px 32px;font-size:16.500px;line-height:1.42}.box li::before{top:9px}
+.gua{display:grid;grid-template-columns:150px 1fr;gap:38px;align-items:center;border:3px solid var(--d);border-radius:14px;padding:36px 40px}.gua .s{width:150px;height:150px;border-radius:50%;background:var(--d);color:var(--y);display:grid;place-content:center;text-align:center;font:800 15px/1.2 Bric,sans-serif}.gua .s b{font-size:58px;line-height:.9;display:block}.gua p{margin-top:12px}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:19px 0;font-weight:700;line-height:1.35}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-weight:500;font-size:27px;line-height:1;color:var(--g)}details[open] summary::after{transform:rotate(45deg)}details p{padding:0 44px 22px 0;color:#35423c}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:36px 0 40px;text-align:left}.two>div{padding:30px;border-radius:12px;background:var(--d2)}.two .k{background:#fff;color:var(--ink)}.two .k h3{color:var(--ink)}.two p{margin-top:10px}
+footer{background:#0a1813;color:#8fa499;font-size:14.500px;padding:34px 0 44px}footer p+p{margin-top:9px}
+.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 24px #0002;padding:10px 20px calc(10px + env(safe-area-inset-bottom));z-index:9;transform:translateY(120%);visibility:hidden;transition:transform .22s}.bar.on{transform:none;visibility:visible}.bar .w{width:min(1120px,100%);display:flex;align-items:center;justify-content:space-between;gap:14px}.bar b{font:800 23px/1 Bric,sans-serif;display:block}.bar span{font-size:14.500px;color:var(--mut)}.bar .cta{min-height:50px;padding:9px 24px;font-size:18px;box-shadow:0 3px 0 #c98f00}
+.draft{background:#7a1d0d;color:#fff;text-align:center;font-size:15px;padding:8px 16px}
+@media(max-width:860px){body{font-size:17.500px}section{padding:58px 0}.hd{padding:11px 0}.hd .w{justify-content:center;font-size:16px}.hd img{width:30px;height:30px}
+.hero{padding-top:8px}.hero .w{grid-template-columns:1fr;gap:0;text-align:center}.hero h1{font-size:clamp(35px,10.200vw,46px)}.hero .sub{font-size:17.500px;margin:15px auto 20px}.hero .cta{width:100%}.hero .safe{margin-top:14px;font-size:14.500px}.art{min-height:0;height:94vw;max-height:520px;margin-top:20px}.art .m{width:64%;left:18%}.art .b{bottom:18px;width:100%;left:0}
+.facts .w{grid-template-columns:1fr 1fr}.steps,.ph,.fit,.two,.offer .g{grid-template-columns:1fr}.steps{gap:30px}.fs{grid-template-columns:1fr}.fs>div{padding:24px}.fs p{font-size:19px}.calc{padding:26px 22px}
+.bk{grid-template-columns:1fr;gap:26px;padding:44px 0}.bk img.c{width:190px}.gal{margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;grid-auto-columns:70%}.fit>div{padding:26px 22px}.box{padding:26px 20px}.box .cta{font-size:19.500px;padding-inline:12px}.pr b{font-size:68px}.gua{grid-template-columns:1fr;padding:28px 22px;gap:20px}.gua .s{width:112px;height:112px;font-size:12px}.gua .s b{font-size:42px}.mid .cta,.end .cta{width:100%}details p{padding-right:0}footer{padding-bottom:110px}.ph>div{display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:center}.ph img{width:92px;height:92px;margin:0}.ph p{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+section{padding:74px 0}.cta{white-space:nowrap}.bul{font-weight:400;opacity:.6;padding:0 3px}
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:34px}.rv figure{border:1px solid var(--line);border-radius:12px;padding:26px;margin:0}.rv blockquote{font-size:18px;line-height:1.5}.rv figcaption{margin-top:14px;font-weight:700;font-size:16px}.rv small{display:block;font-weight:400;color:var(--mut);font-size:14.5px;margin-top:2px}
+.b3{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin-top:42px}.b3 img{width:210px;border-radius:3px 6px 6px 3px;box-shadow:0 24px 38px -18px #0008,0 3px 10px #0003;margin-bottom:24px}.b3 h3{font-size:26px}.b3 .p{margin:9px 0 10px;font-size:18.5px;color:#35423c}.b3 ul,.bn ul{list-style:none}.b3 li,.bn li{position:relative;padding:7px 0 7px 30px;line-height:1.42;font-size:17.5px}.b3 li::before,.bn li::before{content:"";position:absolute;left:4px;top:11px;width:6px;height:13px;border:solid var(--g);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.bn .w{display:grid;grid-template-columns:1fr 1.05fr;gap:54px;align-items:center}.bn .tag{display:inline-block;background:var(--y);color:#16130a;font:800 16px/1 Bric;padding:9px 13px;border-radius:6px;margin-bottom:17px}.bn p{margin-top:15px}.bn ul{margin-top:15px}.bn li{color:#dfe8e2}.bn li::before{border-color:var(--y)}
+.au{display:flex;align-items:center;gap:26px;justify-content:center;padding:44px 0;text-align:left}.au .f{display:flex;flex:none}.au img{width:92px;height:92px;border-radius:50%;background:#081510;border:3px solid #fff;margin-left:-20px}.au img:first-child{margin-left:0}.au p{max-width:34em}
+.box .free td{color:var(--g);font-weight:700}.box .gu{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:16.5px;line-height:1.45}.box .gu b{display:block}
+@media(min-width:861px){.b3 img{height:297px;width:auto}.b3 h3{max-width:9.2em}}
+@media(max-width:860px){section{padding:54px 0}.b3{grid-template-columns:1fr;gap:46px}.b3 img{width:170px}.bn .w{grid-template-columns:1fr;gap:30px}.bn .w img{order:-1}.au{flex-direction:column;text-align:center;gap:16px;padding:34px 0}.au img{width:78px;height:78px}.cta{font-size:19.5px;padding-inline:14px}.box .cta{font-size:19.5px}.bar .cta{font-size:17px;padding-inline:18px}}
+/*price*/.box .pr{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:15px}.box .pr b{line-height:1;display:block}.box .pr span{font-size:18.5px;line-height:1.4;font-weight:500;color:var(--ink,#14201b)}
+@media(max-width:860px){.box .cta{font-size:min(18px,4.5vw);padding-inline:6px}.box .pr{gap:12px}.box .pr b{font-size:min(62px,15.4vw)}.box .pr span{font-size:17px;white-space:nowrap}.box td+td{padding-left:10px}}
 </style>
 </head>
-<body class="bg-[#111111] text-white antialiased overflow-x-hidden">
+<body>
+<div class="hd"><div class="w"><img src="assets/seal-gold.svg" alt="" width="36" height="36">Pensamiento Estoico</div></div>
+<section class="hero"><div class="w">
+ <div><h1>Deja de perder días <em>por el silencio de otra persona.</em></h1>
+ <p class="sub">Tres guías estoicas breves para calmar los pensamientos, mantener la distancia y sostener tus límites. Empieza esta noche con un ejercicio de tres minutos.</p>
+ <a class="cta" href="https://pay.hotmart.com/F109157011P?checkoutMode=10" data-buy="hero"><span>Quiero los 3 libros <span class="bul">•</span> Solo 9,99 €</span></a><p class="safe">PDF al instante. Un solo pago. <span style="white-space:nowrap">Garantía de reembolso de 7 días.</span></p></div>
+ <div class="art"><img class="m" src="assets/marcus.webp" width="900" height="906" alt=""><img class="b" src="assets/trilogy.webp" width="1500" height="756" alt="No persigas a quien no te busca, No obedezcas a tus pensamientos y Ya no tienes nada que demostrar" fetchpriority="high"></div>
+</div></section>
 
-<!-- NAV -->
-<nav class="fixed top-0 left-0 right-0 z-50 bg-[#111111]/80 backdrop-blur-md border-b border-white/5">
-  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center">
-    <div class="flex flex-col leading-tight">
-      <span style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;">
-        <span style="color:#EDEDED;">Pensamiento</span>&nbsp;<span style="color:#C8F135;">Estoico</span>
-      </span>
-      <span style="font-size:0.62rem;font-weight:300;color:rgba(255,255,255,0.4);letter-spacing:1px;">by Stoic Reset Hub</span>
-    </div>
-  </div>
-</nav>
+<section id="reviews" hidden><div class="w"><h2>Lo que dicen los lectores</h2><div class="rv"></div></div></section>
 
-<!-- HERO -->
-<div class="pt-16 flex flex-col">
-<section class="bg-[#111111] px-6 pt-8 sm:pt-20 pb-12 sm:pb-20 flex items-start relative overflow-hidden">
-  <div class="absolute -top-40 -left-40 w-80 h-80 bg-[#C8F135]/10 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="absolute -bottom-40 -right-40 w-80 h-80 bg-[#C8F135]/6 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="max-w-5xl mx-auto w-full relative z-10">
-    <div class="flex flex-col lg:flex-row gap-4 lg:gap-6 items-start">
-      <div class="flex-1 reveal active">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2 mb-4 justify-start pl-0">
-          <span class="text-xs font-semibold tracking-widest uppercase text-slate-500 whitespace-nowrap">Para quienes piensan demasiado</span>
-          <span class="text-xs font-bold tracking-widest uppercase text-accent whitespace-nowrap">y ya están hartos</span>
-        </div>
-        <h1 class="font-serif-display text-[2.75rem] sm:text-6xl lg:text-6xl font-bold text-white leading-[1.1] tracking-tight mb-6 text-left">
-          <span>Deja de querer</span><br>
-          <span class="text-accent italic">controlarlas.</span>
-        </h1>
-        <p class="text-base sm:text-lg text-slate-400 leading-relaxed mb-8 max-w-lg text-left">
-          La guía práctica para silenciar el ruido mental, ignorar las provocaciones y recuperar tu autorrespeto, de una vez por todas.
-        </p>
-        <div class="flex flex-wrap gap-3 sm:gap-5 mb-4 sm:mb-8 justify-start">
-          <div class="flex items-center gap-2 text-slate-400 text-sm"><span>📖 Guía en PDF</span></div>
-          <div class="flex items-center gap-2 text-slate-400 text-sm"><span>⚡ Acceso inmediato</span></div>
-          <div class="flex items-center gap-2 text-slate-400 text-sm"><span>💎 Contenido original</span></div>
-          <div class="flex items-center gap-2 text-slate-400 text-sm"><span>♾️ Acceso de por vida</span></div>
-        </div>
-        <div class="flex flex-col items-start w-full">
-          <div class="flex flex-col items-center w-full sm:w-auto">
-            <a href="https://pay.hotmart.com/I107074305W?checkoutMode=10" target="_blank" class="w-full sm:w-auto block">
-              <button class="btn-pulse btn-shine relative overflow-hidden h-14 w-full sm:w-auto sm:h-16 px-6 sm:px-12 text-[13.5px] sm:text-lg font-bold bg-accent hover:brightness-110 text-black rounded-full shadow-lg shadow-[#C8F135]/8 transition-all duration-300 hover:scale-105">
-                <span class="sm:hidden">SÍ, QUIERO RECUPERAR MI PAZ →</span>
-                <span class="hidden sm:inline">SÍ, QUIERO RECUPERAR MI PAZ →</span>
-              </button>
-            </a>
-            <p class="text-slate-500 text-xs mt-3">Pago único · Sin suscripción · Checkout seguro</p>
-          </div>
-        </div>
-      </div>
-      <div class="hidden lg:flex w-full lg:w-[400px] flex-shrink-0 self-stretch flex-col justify-center reveal active">
-        <img src="./assets/images/mockup.png" alt="Mockup del ebook Pensamiento Estoico" style="width:100%;max-width:400px;height:auto;object-fit:contain;filter:drop-shadow(0 32px 56px rgba(0,0,0,0.5)) drop-shadow(0 0 40px rgba(200,241,53,0.08));">
-      </div>
-    </div>
-  </div>
-</section>
+<section><div class="n">
+ <h2>¿Te suena?</h2>
+ <ul class="ck"><li>Has leído una respuesta corta tantas veces que ya no significa nada.</li><li>Escribes el mensaje, lo borras y lo vuelves a escribir.</li><li>Te prometiste contacto cero y luego miraste “solo una vez”.</li><li>Dices “no pasa nada” cuando sí pasa.</li></ul>
+ <p class="big">Que deberías soltarlo ya lo sabes. Lo que necesitas es algo que hacer en el momento exacto en que empieza.</p>
+ <div class="mid"><a class="cta" href="https://pay.hotmart.com/F109157011P?checkoutMode=10" data-buy="sound_familiar"><span>Quiero los 3 libros <span class="bul">•</span> Solo 9,99 €</span></a></div>
+</div></section>
 
-<!-- QUÉ INCLUYE -->
-<section class="bg-[#0d0d0d] pt-10 sm:pt-16 px-6 pb-12 sm:pb-20 border-t border-white/5 relative overflow-hidden">
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[200px] bg-accent/4 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="max-w-6xl mx-auto relative z-10">
-    <div class="text-center mb-6 sm:mb-12 reveal">
-      <span class="inline-block text-[11px] font-semibold tracking-widest uppercase text-accent mb-3 opacity-75">¿QUÉ INCLUYE?</span>
-      <h2 class="font-serif-display text-3xl sm:text-5xl font-bold text-white leading-tight tracking-tight">Domina tu mente, <span class="text-accent">no solo tus reacciones.</span></h2>
-    </div>
-    <div class="grid lg:grid-cols-2 gap-5 items-stretch">
-      <div class="bg-white/[0.03] rounded-2xl p-6 sm:p-8 h-full reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <div class="mb-8">
-          <h3 class="text-2xl sm:text-3xl font-bold text-white leading-tight tracking-tight">Lo que <span class="text-accent">vas a aprender</span></h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Directo al grano. Práctico y objetivo</p>
-        </div>
-        <ul class="space-y-3">
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Dejar de permitir que pequeñas provocaciones arruinen todo tu día</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">La regla de los 3 segundos: dominar el espacio entre el estímulo y la reacción</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Establecer límites personales claros, sin culpa y sin drama</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Silenciar el ruido mental nocturno y dormir con la mente en calma</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Dejar de buscar validación y recuperar el autorrespeto</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Aplicar principios estoicos a las relaciones modernas y a los conflictos cotidianos</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Elegir la paz en lugar de agotarte queriendo ganar cada discusión</span></li>
-          <li class="flex items-start gap-3"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 mt-0.5" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="text-slate-300 text-sm leading-snug">Construir una resiliencia duradera que no se debilite cuando las cosas se pongan difíciles</span></li>
-        </ul>
-      </div>
-      <div class="flex flex-col reveal">
-        <div class="mb-4 text-center sm:text-left">
-          <h3 class="text-2xl sm:text-3xl font-bold text-white px-4 sm:px-0">¿Para quién <span class="text-accent">es</span>?</h3>
-          <p class="text-slate-400 text-xs sm:text-sm mt-2">Si te reconoces en alguno de estos perfiles.</p>
-        </div>
-        <div class="group flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white/[0.03] hover:bg-white/[0.08] hover:shadow-lg hover:shadow-accent/10 transition-all duration-300 flex-1 mt-2 cursor-pointer" style="border:1px solid rgba(200,241,53,0.18);">
-          <div class="w-12 h-12 rounded-xl bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 text-xl" style="border:1px solid rgba(200,241,53,0.18);">🧠</div>
-          <div><p class="text-white font-semibold text-base">Quien piensa demasiado</p><p class="text-slate-500 text-sm leading-relaxed mt-1">Silencia el ruido. Recupera tu enfoque y tu energía mental</p></div>
-        </div>
-        <div class="group flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white/[0.03] hover:bg-white/[0.08] hover:shadow-lg hover:shadow-accent/10 transition-all duration-300 flex-1 mt-2 cursor-pointer" style="border:1px solid rgba(200,241,53,0.18);">
-          <div class="w-12 h-12 rounded-xl bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 text-xl" style="border:1px solid rgba(200,241,53,0.18);">😤</div>
-          <div><p class="text-white font-semibold text-base">Quien siempre reacciona</p><p class="text-slate-500 text-sm leading-relaxed mt-1">Deja de ser esclavo de los estados de ánimo y las palabras de los demás</p></div>
-        </div>
-        <div class="group flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white/[0.03] hover:bg-white/[0.08] hover:shadow-lg hover:shadow-accent/10 transition-all duration-300 flex-1 mt-2 cursor-pointer" style="border:1px solid rgba(200,241,53,0.18);">
-          <div class="w-12 h-12 rounded-xl bg-[#1a2a0f] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 text-xl" style="border:1px solid rgba(200,241,53,0.18);">🕊️</div>
-          <div><p class="text-white font-semibold text-base">Quien busca paz interior</p><p class="text-slate-500 text-sm leading-relaxed mt-1">Elige la soberanía emocional en lugar del drama sin fin</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="pale"><div class="n">
+ <h2>Empieza con un gesto sencillo</h2>
+ <div class="fs" style="background:#fff"><div class="a" style="background:#fff"><h3>Lo que pasó</h3><p>El viernes mandé un mensaje. Es domingo y no hay respuesta.</p></div><div class="z"><h3>Lo que añadió tu mente</h3><p>Me está evitando. Y no tiene el valor de decírmelo.</p></div></div>
+ <p>El primer recuadro es incómodo, pero puedes vivir con él. El segundo te quita el sueño. En el primer ejercicio aprendes a separarlos sobre el papel, en unos tres minutos.</p>
+</div></section>
 
-<!-- TESTIMONIOS / RESULTADOS -->
-<section class="bg-[#111111] pt-10 sm:pt-16 px-6 pb-12 sm:pb-20 border-t border-white/5 relative overflow-hidden">
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-accent/4 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="max-w-6xl mx-auto relative z-10">
-    <div class="text-center mb-6 sm:mb-12 reveal">
-      <span class="inline-block text-[11px] font-semibold tracking-widest uppercase text-accent mb-3 opacity-75">RESULTADOS</span>
-      <h2 class="font-serif-display text-[1.6rem] sm:text-5xl font-bold text-white tracking-tight leading-tight mb-3">Cambios reales<br class="sm:hidden"> <span class="text-accent">de lectores reales</span></h2>
-      <p class="text-slate-500 text-sm">De personas que aplicaron el método y transformaron su relación con el mundo</p>
-    </div>
-    <div class="grid grid-cols-3 gap-2 sm:gap-4 mb-6 sm:mb-12 reveal">
-      <div class="text-center p-3 sm:p-6 bg-white/[0.03] rounded-2xl flex flex-col items-center justify-center" style="border:1px solid rgba(200,241,53,0.18);">
-        <p class="text-xl sm:text-4xl font-bold text-accent leading-tight">Cero relleno</p>
-        <p class="text-slate-400 text-xs sm:text-sm mt-1">Directo al grano</p>
-      </div>
-      <div class="text-center p-3 sm:p-6 bg-white/[0.03] rounded-2xl flex flex-col items-center justify-center" style="border:1px solid rgba(200,241,53,0.18);">
-        <p class="text-xl sm:text-4xl font-bold text-accent leading-tight">€9.99</p>
-        <p class="text-slate-400 text-xs sm:text-sm mt-1">Pago único</p>
-      </div>
-      <div class="text-center p-3 sm:p-6 bg-white/[0.03] rounded-2xl flex flex-col items-center justify-center" style="border:1px solid rgba(200,241,53,0.18);">
-        <p class="text-xl sm:text-4xl font-bold text-accent leading-tight">4.9★</p>
-        <p class="text-slate-400 text-xs sm:text-sm mt-1">Valoración</p>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-3 gap-5">
-      <div class="bg-white/[0.03] rounded-2xl p-6 flex flex-col gap-4 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-[10px] font-semibold px-3 py-1 rounded-full tracking-widest uppercase" style="border:1px solid rgba(200,241,53,0.5);color:#C8F135;background:rgba(200,241,53,0.06);">COMPRA VERIFICADA</span>
-            <span style="color:#FFD700;font-size:0.85rem;letter-spacing:2px;">★★★★★</span>
-          </div>
-        <p class="text-slate-300 text-sm leading-relaxed italic">"Compré el ebook por pura curiosidad, pero la verdad es que me sorprendió. Lo que más me impactó fue lo prácticos que son los ejemplos. Nada de teoría complicada, sino ideas claras que reconoces al instante en el día a día. Sobre todo en conversaciones donde antes reaccionaba demasiado rápido."</p>
-        <div class="mt-auto pt-4 flex items-center gap-3" style="border-top:1px solid rgba(200,241,53,0.3);">
-          <img src="./assets/images/thomas.jpg" style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;">
-          <div><p class="text-white text-sm font-semibold">Alejandro R.</p><p class="text-slate-500 text-xs">Gerente de proyectos · Madrid</p></div>
-        </div>
-      </div>
-      <div class="bg-white/[0.03] rounded-2xl p-6 flex flex-col gap-4 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-[10px] font-semibold px-3 py-1 rounded-full tracking-widest uppercase" style="border:1px solid rgba(200,241,53,0.5);color:#C8F135;background:rgba(200,241,53,0.06);">ACCESO ANTICIPADO</span>
-            <span style="color:#FFD700;font-size:0.85rem;letter-spacing:2px;">★★★★★</span>
-          </div>
-        <p class="text-slate-300 text-sm leading-relaxed italic">"Lo que más me gustó de este ebook es su tono calmado y directo. No se siente como una guía de autoayuda común, sino más bien como un espejo claro. Mientras leía, noté cuánta energía había estado invirtiendo en reacciones innecesarias. Muy valioso, sobre todo si quieres volver a sentirte estable por dentro."</p>
-        <div class="mt-auto pt-4 flex items-center gap-3" style="border-top:1px solid rgba(200,241,53,0.3);">
-          <img src="./assets/images/sabine.jpg" style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;">
-          <div><p class="text-white text-sm font-semibold">Carmen L.</p><p class="text-slate-500 text-xs">Profesora · Barcelona</p></div>
-        </div>
-      </div>
-      <div class="bg-white/[0.03] rounded-2xl p-6 flex flex-col gap-4 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-[10px] font-semibold px-3 py-1 rounded-full tracking-widest uppercase" style="border:1px solid rgba(200,241,53,0.5);color:#C8F135;background:rgba(200,241,53,0.06);">COMPRA VERIFICADA</span>
-            <span style="color:#FFD700;font-size:0.85rem;letter-spacing:2px;">★★★★★</span>
-          </div>
-        <p class="text-slate-300 text-sm leading-relaxed italic">"La parte sobre la distancia emocional fue para mí lo más importante. No se trata de volverte frío ni indiferente, sino de aprender por fin a no responder de inmediato a cada impulso. Justo eso es lo que hace tan útil este ebook: se mantiene práctico, calmado y aun así muy certero."</p>
-        <div class="mt-auto pt-4 flex items-center gap-3" style="border-top:1px solid rgba(200,241,53,0.3);">
-          <img src="./assets/images/markus.jpg" style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;">
-          <div><p class="text-white text-sm font-semibold">Pablo M.</p><p class="text-slate-500 text-xs">Autónomo · Sevilla</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section><div class="w">
+ <h2>Tres libros, paso a paso</h2>
+ <div class="b3">
+ <div><img src="assets/obey.webp" width="640" height="905" loading="lazy" alt="Portada de No obedezcas a tus pensamientos"><h3>No obedezcas a tus pensamientos</h3><p class="p">Calma el bucle esta misma noche.</p><ul><li>Diez bucles mentales, cada uno con su salida</li><li>Ocho herramientas para el momento en que empieza</li><li>Un plan de cinco días</li></ul></div>
+ <div><img src="assets/chase.webp" width="640" height="903" loading="lazy" alt="Portada de No persigas a quien no te busca"><h3>No persigas a quien no te busca</h3><p class="p">Deja de mirar el móvil.</p><ul><li>Cómo tomar distancia, también con hijos o trabajo en común</li><li>Cómo contestar a “Te echo de menos” y “Hola, cuánto tiempo”</li><li>Treinta días guiados</li></ul></div>
+ <div><img src="assets/prove.webp" width="640" height="842" loading="lazy" alt="Portada de Ya no tienes nada que demostrar"><h3>Ya no tienes nada que demostrar</h3><p class="p">Di que no con amabilidad.</p><ul><li>Un límite en tres frases</li><li>Qué contestar cuando se resisten</li><li>Cuarenta frases que puedes usar tal cual</li></ul></div>
+ </div>
+ <div class="mid"><a class="cta" href="https://pay.hotmart.com/F109157011P?checkoutMode=10" data-buy="books"><span>Quiero los 3 libros <span class="bul">•</span> Solo 9,99 €</span></a></div>
+</div></section>
 
-<!-- CTA / OFERTA - 2 columnas -->
-<section class="bg-[#0d0d0d] pt-10 sm:pt-16 px-6 pb-12 sm:pb-20 border-t border-white/5 relative overflow-hidden" id="offer">
-  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="max-w-5xl mx-auto relative z-10 reveal">
-    <h2 class="font-serif-display text-[1.6rem] sm:text-5xl font-bold text-white leading-tight mb-6 text-center">
-      Deja de regalar tu<br class="sm:hidden"><span class="hidden sm:inline"> </span><span class="text-accent italic">paz interior.</span>
-    </h2>
-    <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-8 sm:mb-10 max-w-xl mx-auto text-center">
-      Por el precio de un café, obtienes la guía práctica para recuperar tu soberanía emocional. Deja de volver a lo que te hace daño.
-    </p>
+<section class="pale"><div class="w">
+ <h2>Por dentro</h2>
+ <div class="gal" tabindex="0" role="region" aria-label="Páginas de los tres libros">
+ <img src="assets/chase-34.webp" width="620" height="875" loading="lazy" alt="Tres formas de contestar a Te echo de menos"><img src="assets/obey-30.webp" width="620" height="877" loading="lazy" alt="El veredicto, uno de los diez bucles"><img src="assets/prove-35.webp" width="620" height="816" loading="lazy" alt="Frases para usar con la familia"><img src="assets/chase-21.webp" width="620" height="875" loading="lazy" alt="Qué hacer cuando quieres mirar su perfil"><img src="assets/prove-24.webp" width="620" height="816" loading="lazy" alt="La fórmula de las tres piedras"><img src="assets/chase-42.webp" width="620" height="875" loading="lazy" alt="El registro de treinta días"></div>
+</div></section>
 
-    <div class="flex lg:hidden justify-center mt-2 mb-8">
-      <img src="./assets/images/mockup.png" alt="Mockup del ebook Pensamiento Estoico" style="width:75%;max-width:380px;height:auto;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,0.5)) drop-shadow(0 0 30px rgba(200,241,53,0.08));">
-    </div>
-    <div class="flex flex-col lg:flex-row gap-16 items-center justify-center max-w-4xl mx-auto">
+<section class="dark bn"><div class="w">
+ <div><span class="tag">De regalo</span><h2>El Kit de Práctica</h2><p>Doce fichas sacadas de los libros, para imprimir y rellenar.</p><ul><li>Las cuatro líneas, para el pensamiento que siempre vuelve</li><li>Treinta días en una página, para la pared</li><li>Un registro de impulsos, para cuando quieras ceder</li><li>Cuarenta frases para recortar y llevar contigo</li></ul></div>
+ <img src="assets/pack.webp" width="1100" height="664" loading="lazy" alt="Fichas impresas del Kit de Práctica">
+</div></section>
 
-      <!-- Izquierda: QUÉ RECIBES -->
-      <div class="w-full lg:w-80 flex-shrink-0 flex flex-col gap-3 items-center lg:items-start">
-        <p class="text-xs font-semibold tracking-widest uppercase text-accent opacity-75">QUÉ RECIBES</p>
-        <ul class="space-y-4">
-          <li class="flex items-center gap-3 text-slate-300 text-sm whitespace-nowrap"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>La guía táctica completa (PDF)</li>
-          <li class="flex items-center gap-3 text-slate-300 text-sm whitespace-nowrap"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Cero relleno · Práctico y objetivo</li>
-          <li class="flex items-center gap-3 text-slate-300 text-sm whitespace-nowrap"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Acceso de por vida · Lee donde sea</li>
-          <li class="flex items-center gap-3 text-slate-300 text-sm whitespace-nowrap"><span class="w-5 h-5 rounded-full bg-[#1a2a0f] flex items-center justify-center flex-shrink-0" style="border:1px solid rgba(200,241,53,0.18);"><svg viewBox="0 0 12 12" fill="none" style="width:10px;height:10px;"><path d="M2 6l3 3 5-5" stroke="#C8F135" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Pago único. Sin costos ocultos</li>
-        </ul>
-        <p class="text-slate-500 text-xs italic whitespace-nowrap">Entrega segura. Listo para leer en menos de 60 segundos.</p>
-      </div>
+<div class="w au"><div class="f"><img src="assets/med-epictetus.webp" width="300" height="300" loading="lazy" alt="Epicteto"><img src="assets/med-seneca.webp" width="300" height="300" loading="lazy" alt="Séneca"><img src="assets/med-marcus.webp" width="300" height="300" loading="lazy" alt="Marco Aurelio"></div><p>Basados en Epicteto, Séneca y Marco Aurelio, en un español sencillo. Cada cita lleva su fuente.</p></div>
 
-      <!-- Derecha: caja de precio + botón -->
-      <div class="w-full lg:w-[420px] flex-shrink-0">
-        <div class="bg-[#0a0a0a] rounded-2xl p-6 sm:p-8 flex flex-col gap-4" style="border:1px solid rgba(200,241,53,0.08);">
-          <div>
-            <span class="text-[10px] font-semibold px-3 py-1 rounded-full tracking-widest uppercase" style="border:1px solid rgba(200,241,53,0.5);color:#C8F135;background:rgba(200,241,53,0.06);">Oferta especial</span>
-          </div>
-          <p class="text-slate-500 text-lg line-through mt-1">€15.86</p>
-          <div class="flex items-baseline gap-2 -mt-1">
-            <span class="text-6xl sm:text-7xl font-extrabold text-white leading-none">€9.99</span>
-          </div>
-          <a href="https://pay.hotmart.com/I107074305W?checkoutMode=10" target="_blank" class="w-full mt-2">
-            <button class="btn-pulse btn-shine relative overflow-hidden w-full h-14 sm:h-14 text-[11.5px] sm:text-[15px] font-bold bg-accent hover:brightness-110 text-black rounded-xl shadow-lg shadow-[#C8F135]/10 transition-all duration-300 hover:scale-105 px-4 leading-none">
-              <span class="sm:hidden">SÍ, QUIERO RECUPERAR MI PAZ</span>
-              <span class="hidden sm:inline">SÍ, QUIERO RECUPERAR MI PAZ →</span>
-            </button>
-          </a>
-          <div class="flex items-center justify-center gap-2 rounded-xl py-4 px-6 mt-1 sm:justify-center" style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);">
-            <span class="text-base flex-shrink-0 sm:ml-0 -ml-4">🛡</span>
-            <p class="text-white text-xs font-semibold text-center sm:text-center text-left">Pago 100% seguro<br>Sin suscripción</p>
-          </div>
-        </div>
-      </div>
+<section class="offer" id="offer"><div class="w g">
+ <div><h2>Tres libros.<br>Un precio pequeño.</h2><p>Léelos esta noche, imprime lo que necesites y guárdalos para la próxima vez.</p></div>
+ <div class="box"><table><tbody><tr><td>No obedezcas a tus pensamientos</td><td>Incluido</td></tr><tr><td>No persigas a quien no te busca</td><td>Incluido</td></tr><tr><td>Ya no tienes nada que demostrar</td><td>Incluido</td></tr><tr class="free"><td>El Kit de Práctica</td><td>Gratis</td></tr></tbody></table>
+ <div class="pr"><b>9,99 €</b><span>por todo.<br>Un solo pago.</span></div>
+ <a class="cta" href="https://pay.hotmart.com/F109157011P?checkoutMode=10" data-buy="offer"><span>Quiero los 3 libros <span class="bul">•</span> Solo 9,99 €</span></a>
+ <p class="gu"><b>Garantía de reembolso de 7 días</b>Si los libros no te ayudan, pide el reembolso en Hotmart en un plazo de 7 días y recuperas tu dinero. Tus derechos legales no cambian.</p></div>
+</div></section>
 
-    </div>
-  </div>
-</section>
+<section><div class="n">
+ <h2 style="margin-bottom:28px">Preguntas</h2>
+ <details><summary>¿Con estos libros volverá mi ex?</summary><p>Ningún libro puede prometerlo. Estos te ayudan a recuperar tu atención y el respeto por ti. Si esa persona vuelve, decidirás con la cabeza clara.</p></details>
+ <details><summary>Ya rompí el contacto cero. ¿Es demasiado tarde?</summary><p>No. Hay una página para eso. Cierras la puerta que usaste y sigues contando desde donde estabas.</p></details>
+ <details><summary>¿Tengo que saber de estoicismo?</summary><p>No. Todo está escrito con sencillez y termina en algo que puedes hacer.</p></details>
+ <details><summary>¿Cómo recibo los libros?</summary><p>Son archivos PDF. En cuanto se confirma el pago, Hotmart te envía el acceso por correo. Puedes leerlos en cualquier dispositivo o imprimirlos.</p></details>
+ <details><summary>¿Esto es terapia?</summary><p>No. Son guías con fines educativos. Si tu salud o tu seguridad están en riesgo, acude primero a un profesional.</p></details>
+</div></section>
 
-<!-- FAQ -->
-<section class="bg-[#0d0d0d] pt-10 sm:pt-16 px-6 pb-12 sm:pb-20 border-t border-white/5">
-  <div class="max-w-3xl mx-auto">
-    <div class="text-center mb-6 sm:mb-12 reveal">
-      <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Preguntas frecuentes</h2>
-    </div>
-    <div class="space-y-3" id="faq">
-      <details class="bg-white/[0.03] rounded-2xl px-6 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <summary class="py-5 font-semibold text-white cursor-pointer flex justify-between items-center gap-3 list-none">💳 ¿Cuánto cuesta?</summary>
-        <div class="pb-5 text-slate-400 text-sm leading-relaxed">La guía cuesta un pago único de €9.99. Sin costos ocultos, sin cobros recurrentes, sin suscripción. Pagas una vez y es tuya para siempre.</div>
-      </details>
-      <details class="bg-white/[0.03] rounded-2xl px-6 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <summary class="py-5 font-semibold text-white cursor-pointer flex justify-between items-center gap-3 list-none">💰 ¿Qué métodos de pago aceptan?</summary>
-        <div class="pb-5 text-slate-400 text-sm leading-relaxed">Puedes pagar de forma segura con las principales tarjetas de crédito y débito (Visa, Mastercard, AMEX, Discover), así como con Apple Pay, Google Pay y PayPal en la mayoría de las regiones.</div>
-      </details>
-      <details class="bg-white/[0.03] rounded-2xl px-6 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <summary class="py-5 font-semibold text-white cursor-pointer flex justify-between items-center gap-3 list-none">🔐 ¿Es seguro el pago?</summary>
-        <div class="pb-5 text-slate-400 text-sm leading-relaxed">Sí. El pago se procesa con cifrado SSL, el mismo estándar que usan los principales bancos. Nunca vemos ni almacenamos los datos de tu tarjeta.</div>
-      </details>
-      <details class="bg-white/[0.03] rounded-2xl px-6 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <summary class="py-5 font-semibold text-white cursor-pointer flex justify-between items-center gap-3 list-none">⚡ ¿Cuánto tarda en llegarme el acceso?</summary>
-        <div class="pb-5 text-slate-400 text-sm leading-relaxed">Inmediato. En cuanto se completa la compra, aparece un enlace de descarga en pantalla y se envía en tiempo real a tu correo electrónico.</div>
-      </details>
-      <details class="bg-white/[0.03] rounded-2xl px-6 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <summary class="py-5 font-semibold text-white cursor-pointer flex justify-between items-center gap-3 list-none">📱 ¿Puedo leerlo en el celular o la tableta?</summary>
-        <div class="pb-5 text-slate-400 text-sm leading-relaxed">Claro. El PDF es totalmente compatible con iPhone, Android, iPad, Kindle y cualquier computadora, desde cualquier navegador o lector de PDF estándar.</div>
-      </details>
-      <details class="bg-white/[0.03] rounded-2xl px-6 reveal" style="border:1px solid rgba(200,241,53,0.18);">
-        <summary class="py-5 font-semibold text-white cursor-pointer flex justify-between items-center gap-3 list-none">🔁 ¿Tendré que volver a pagar en el futuro?</summary>
-        <div class="pb-5 text-slate-400 text-sm leading-relaxed">No. Compra única, acceso de por vida. Una vez descargado, es tuyo para siempre, sin costos futuros.</div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="w-full border-t border-white/5 py-8 px-6 text-center bg-[#0a0a0a]">
-  <p class="text-slate-600 text-xs mb-2">Pensamiento Estoico © <span id="yr">2026</span> · by Stoic Reset Hub</p>
-  <p class="text-slate-700 text-xs max-w-xl mx-auto leading-relaxed">Este sitio no está afiliado ni respaldado por Facebook, Instagram, Google ni ninguna otra plataforma.<br>Los resultados pueden variar.</p>
-</footer>
-
-</div>
-
+<section class="dark end" style="text-align:center"><div class="n">
+ <h2>Mañana puede empezar de otra manera</h2><p style="margin:16px auto 30px;max-width:32em">Cuatro líneas en una hoja de papel. El móvil en otra habitación. Ese es todo el primer paso.</p>
+ <a class="cta" href="https://pay.hotmart.com/F109157011P?checkoutMode=10" data-buy="final"><span>Quiero los 3 libros <span class="bul">•</span> Solo 9,99 €</span></a><p class="safe">PDF al instante. Un solo pago. <span style="white-space:nowrap">Garantía de reembolso de 7 días.</span></p>
+</div></section>
+<footer><div class="w"><p>© <span id="yr">2026</span> Pensamiento Estoico. Contenido con fines educativos. No sustituye el asesoramiento médico, psicológico ni legal. Los resultados varían de una persona a otra.</p><p>Este sitio no está afiliado a YouTube, Google, Facebook, Instagram ni a ninguna otra plataforma, ni cuenta con su respaldo. Los pagos los gestiona Hotmart.</p></div></footer>
+<div class="bar"><div class="w"><div><b>9,99 €</b><span>3 libros + Kit de Práctica</span></div><a class="cta" href="https://pay.hotmart.com/F109157011P?checkoutMode=10" data-buy="sticky_bar">Quiero los libros</a></div></div>
 <script>
-document.getElementById('yr').textContent = new Date().getFullYear();
-const reveals = document.querySelectorAll('.reveal:not(.active)');
-if ('IntersectionObserver' in window) {
-  const obs = new IntersectionObserver((entries, o) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('active'); o.unobserve(e.target); } });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  reveals.forEach(el => obs.observe(el));
-} else {
-  reveals.forEach(el => el.classList.add('active'));
-}
-document.querySelectorAll('a[href*="pay.hotmart.com/"]').forEach((link, index) => {
-  const ctaPositions = ['hero_top', 'offer_bottom'];
-  link.addEventListener('click', () => {
-    gtag('event', 'hotmart_checkout_click', {
-      language: 'es',
-      ebook: 'pensamiento_estoico',
-      cta_position: ctaPositions[index] || 'unknown',
-      page_location: window.location.href,
-      destination: link.href,
-      transport_type: 'beacon'
-    });
-  });
-});
-const urlParams = new URLSearchParams(window.location.search);
-const utmKeys = ['utm_source','utm_campaign','utm_medium','utm_content','utm_term'];
-const utmParams = {};
-utmKeys.forEach(k => { const v = urlParams.get(k); if (v) utmParams[k] = v; });
-if (Object.keys(utmParams).length) {
-  document.querySelectorAll('a[href*="hotmart.com"]').forEach(link => {
-    link.addEventListener('click', function(e) {
-      e.preventDefault();
-      const dest = new URL(this.href);
-      Object.entries(utmParams).forEach(([k, v]) => dest.searchParams.set(k, v));
-      window.location.href = dest.toString();
-    });
-  });
-}
+// Paste the Hotmart checkout link of the Spanish trilogy between the quotes.
+var CHECKOUT_URL = "https://pay.hotmart.com/F109157011P?checkoutMode=10";
+
+var $=function(s){return document.querySelector(s)},q=new URLSearchParams(location.search),dest='#offer';
+if(CHECKOUT_URL){var u=new URL(CHECKOUT_URL);['utm_source','utm_campaign','utm_medium','utm_content','utm_term'].forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});dest=u.toString()}
+document.querySelectorAll('[data-buy]').forEach(function(a){a.href=dest;a.addEventListener('click',function(){if(CHECKOUT_URL&&typeof gtag==='function')gtag('event','hotmart_checkout_click',{language:'es',ebook:'trilogia_estoica',page_version:'short_bonus',cta_position:a.dataset.buy,page_location:location.href,destination:a.href,transport_type:'beacon'})})});
+// REAL REVIEWS ONLY. The section appears when there are three or more.
+// free:true shows "Received a free copy", which is required when the reader did not pay.
+var REVIEWS=[
+  // {text:"...",name:"First name, country",free:true},
+];
+if(REVIEWS.length>2){REVIEWS.forEach(function(v){var f=document.createElement('figure'),q=document.createElement('blockquote'),c=document.createElement('figcaption');q.textContent='“'+v.text+'”';c.textContent=v.name;if(v.free){var m=document.createElement('small');m.textContent='Recibió un ejemplar gratuito';c.appendChild(m)}f.append(q,c);$('.rv').appendChild(f)});$('#reviews').hidden=false}
+$('#yr').textContent=new Date().getFullYear();
+if('IntersectionObserver' in window){var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.dataset.buy]=e.isIntersecting});$('.bar').classList.toggle('on',!Object.keys(seen).some(function(k){return seen[k]}))});document.querySelectorAll('[data-buy]:not([data-buy=sticky_bar])').forEach(function(a){io.observe(a)})}
 </script>
 </body>
 </html>
