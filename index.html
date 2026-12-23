@@ -71,9 +71,11 @@ section{padding:74px 0}.cta{white-space:nowrap}.bul{font-weight:400;opacity:.6;p
 @media(max-width:860px){section{padding:54px 0}.b3{grid-template-columns:1fr;gap:46px}.b3 img{width:170px}.bn .w{grid-template-columns:1fr;gap:30px}.bn .w img{order:-1}.au{flex-direction:column;text-align:center;gap:16px;padding:34px 0}.au img{width:78px;height:78px}.cta{font-size:19.5px;padding-inline:14px}.box .cta{font-size:19.5px}.bar .cta{font-size:17px;padding-inline:18px}}
 /*price*/.box .pr{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:15px}.box .pr b{line-height:1;display:block}.box .pr span{font-size:18.5px;line-height:1.4;font-weight:500;color:var(--ink,#14201b)}
 @media(max-width:860px){.box .cta{font-size:min(18px,4.5vw);padding-inline:6px}.box .pr{gap:12px}.box .pr b{font-size:min(62px,15.4vw)}.box .pr span{font-size:17px;white-space:nowrap}.box td+td{padding-left:10px}}
+.alt{display:block;background:#0b1b15;color:#cfdcd4;text-align:center;font-size:15.5px;line-height:1.4;padding:10px 16px;text-decoration:none}.alt b{font-weight:600;color:#fff}.alt span{color:#ffc629;text-decoration:underline;white-space:nowrap}
 </style>
 </head>
 <body>
+<a class="alt" href="/el-poder-de-no-reaccionar/">¿Buscas <b>El Poder de No Reaccionar</b>? <span>El libro está aquí.</span></a>
 <div class="hd"><div class="w"><img src="assets/seal-gold.svg" alt="" width="36" height="36">Pensamiento Estoico</div></div>
 <section class="hero"><div class="w">
  <div><h1>Deja de perder días <em>por el silencio de otra persona.</em></h1>
@@ -156,6 +158,7 @@ var REVIEWS=[
   // {text:"...",name:"First name, country",free:true},
 ];
 if(REVIEWS.length>2){REVIEWS.forEach(function(v){var f=document.createElement('figure'),q=document.createElement('blockquote'),c=document.createElement('figcaption');q.textContent='“'+v.text+'”';c.textContent=v.name;if(v.free){var m=document.createElement('small');m.textContent='Recibió un ejemplar gratuito';c.appendChild(m)}f.append(q,c);$('.rv').appendChild(f)});$('#reviews').hidden=false}
+$('.alt').href='/el-poder-de-no-reaccionar/'+location.search;
 $('#yr').textContent=new Date().getFullYear();
 if('IntersectionObserver' in window){var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.dataset.buy]=e.isIntersecting});$('.bar').classList.toggle('on',!Object.keys(seen).some(function(k){return seen[k]}))});document.querySelectorAll('[data-buy]:not([data-buy=sticky_bar])').forEach(function(a){io.observe(a)})}
 </script>
